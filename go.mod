@@ -1,7 +1,6 @@
 module github.com/nfx/slrp
 
-go 1.20
-toolchain go1.24.1
+go 1.25
 
 require (
 	github.com/bdandy/go-socks4 v1.2.3
@@ -39,7 +38,7 @@ require (
 	github.com/gorilla/css v1.0.0 // indirect
 	github.com/gosuri/uilive v0.0.4 // indirect
 	github.com/gosuri/uiprogress v0.0.1 // indirect
-	github.com/klauspost/compress v1.16.5 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/klauspost/pgzip v1.2.6 // indirect
 	github.com/mattn/go-colorable v0.1.13 // indirect
 	github.com/mattn/go-isatty v0.0.19 // indirect
